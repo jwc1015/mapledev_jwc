@@ -4,10 +4,10 @@
 #define CARP_COLORS CARP_ORGAN_COLOR + CARP_SCLERA_COLOR + CARP_PUPIL_COLOR
 
 ///bonus of the carp: you can swim through space!
-/datum/status_effect/organ_set_bonus/carp
-	id = "organ_set_bonus_carp"
+/datum/status_effect/organ_set_bonus/megacarp
+	id = "organ_set_bonus_megacarp"
 	organs_needed = 4
-	bonus_activate_text = span_notice("Carp DNA is deeply infused with you! You've learned how to propel yourself through space!")
+	bonus_activate_text = span_notice("Mega Carp DNA is deeply infused with you! You've learned how to propel yourself through space!")
 	bonus_deactivate_text = span_notice("Your DNA is once again mostly yours, and so fades your ability to space-swim...")
 	bonus_traits = list(TRAIT_SPACEWALK)
 	limb_overlay = /datum/bodypart_overlay/texture/carpskin
