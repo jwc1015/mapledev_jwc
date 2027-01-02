@@ -84,4 +84,4 @@
 
 /obj/item/organ/tongue/carp
 	liked_foodtypes = GORE | MEAT | SEAFOOD | BUGS | RAW | EGG
-	disliked_foodtypes = GRAIN | DAIRY | CLOTH | GROSS
+	disliked_foodtypes = GRAIN | DAIRY | CLOTH
