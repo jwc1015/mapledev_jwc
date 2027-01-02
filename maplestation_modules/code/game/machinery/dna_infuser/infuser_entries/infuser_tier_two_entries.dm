@@ -19,7 +19,7 @@
 		"always wants to travel",
 	)
 	input_obj_or_mob = list(
-		/mob/living/basic/carp,
+		/mob/living/basic/carp/mega,
 	)
 	output_organs = list(
 		/obj/item/organ/brain/megacarp,
