@@ -7,9 +7,9 @@
 /datum/status_effect/organ_set_bonus/megacarp
 	id = "organ_set_bonus_megacarp"
 	organs_needed = 4
-	bonus_activate_text = span_notice("Mega Carp DNA is deeply infused with you! You've learned how to propel yourself through space!")
-	bonus_deactivate_text = span_notice("Your DNA is once again mostly yours, and so fades your ability to space-swim...")
-	bonus_traits = list(TRAIT_SPACEWALK)
+	bonus_activate_text = span_notice("Mega Carp DNA is deeply infused with you! You've learned how to propel yourself through space, tear open rifts as the carps do, and the toxins of other carps have no hold on you!")
+	bonus_deactivate_text = span_notice("Your DNA is once again mostly yours, and so fades your ability to space-swim, your riftwalking, as well as your resilience against the toxins of carp...")
+	bonus_traits = list(TRAIT_SPACEWALK, TRAIT_CARPOTOXIN_IMMUNE)
 	limb_overlay = /datum/bodypart_overlay/texture/carpskin
 	var/datum/action/cooldown/mob_cooldown/lesser_carp_rift/teleport_action
 
@@ -62,6 +62,8 @@
 	post_init_icon_state = "tongue"
 	greyscale_config = /datum/greyscale_config/mutant_organ
 	greyscale_colors = CARP_COLORS
+	liked_foodtypes = GORE | MEAT | SEAFOOD | BUGS | RAW | EGG
+	disliked_foodtypes = VEGETABLES | JUNKFOOD | GRAIN | FRUIT | DAIRY | SUGAR | PINEAPPLE | CLOTH
 
 /obj/item/organ/tongue/megacarp/Initialize(mapload)
 	. = ..()
@@ -80,9 +82,9 @@
 
 /obj/item/organ/tongue/megacarp/on_bodypart_insert(obj/item/bodypart/limb)
 	. = ..()
-	limb.unarmed_damage_low = 10
-	limb.unarmed_damage_high = 15
-	limb.unarmed_effectiveness = 15
+	limb.unarmed_damage_low = 15
+	limb.unarmed_damage_high = 20
+	limb.unarmed_effectiveness = 20
 
 /obj/item/organ/tongue/megacarp/on_mob_remove(mob/living/carbon/tongue_owner)
 	. = ..()
