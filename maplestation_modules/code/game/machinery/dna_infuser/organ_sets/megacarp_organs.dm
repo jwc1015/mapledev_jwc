@@ -11,6 +11,16 @@
 	bonus_deactivate_text = span_notice("Your DNA is once again mostly yours, and so fades your ability to space-swim...")
 	bonus_traits = list(TRAIT_SPACEWALK)
 	limb_overlay = /datum/bodypart_overlay/texture/carpskin
+	var/datum/action/cooldown/mob_cooldown/lesser_carp_rift/teleport_action
+
+/datum/status_effect/organ_set_bonus/megacarp/enable_bonus(obj/item/organ/inserted_organ)
+    . = ..()
+    teleport_action = new()
+    teleport_action.Grant(owner)
+
+/datum/status_effect/organ_set_bonus/megacarp/disable_bonus(obj/item/organ/removed_organ)
+    . = ..()
+    QDEL_NULL(teleport_action)
 
 ///Carp lungs! You can breathe in space! Oh... you can't breathe on the station, you need low oxygen environments.
 /// Inverts behavior of lungs. Bypasses suffocation due to space / lack of gas, but also allows Oxygen to suffocate.
