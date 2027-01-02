@@ -8,10 +8,10 @@
  * - when completing a tier, add the bonus to an xp system for unlocking new tiers. so instead of getting/giving a tier 1 bonus and unlocking tier 2, tier 1 would add "1" to a total. when you have a total of say, 3, you get the next tier
 */
 /datum/infuser_entry/megacarp
-	name = "Carp"
-	infuse_mob_name = "space-cyprinidae"
-	desc = "Carp-mutants are very well-prepared for long term deep space exploration. In fact, they can't stand not doing it!"
-	threshold_desc = "you learn how to propel yourself through space. Like a fish!"
+	name = "Mega Carp"
+	infuse_mob_name = "cartilaginous-space-cyprinidae"
+	desc = "Mega-Carp-mutants are very well-prepared for long term deep space exploration. In fact, they can't stand not doing it!"
+	threshold_desc = "you learn how to propel yourself through space. Like a fish! You also learn how to tear through space as the carp can, becoming able to teleport with lesser carp rifts."
 	qualities = list(
 		"big jaws, big teeth",
 		"swim through space, no problem",
